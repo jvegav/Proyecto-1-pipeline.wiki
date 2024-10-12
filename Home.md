@@ -42,7 +42,7 @@ Como **ingeniero de datos**, se encargó del entendimiento de datos, la direcci�
 
 **Horas:** 6 horas
 
-**Retos:** 
+**Retos:** acondicionar el pipeline de la entrega pasada para recibir los archivos y enviar las respuestas por medio de las peticiones realizadas
 #### Aporte Daniel (33.33)
 Como **ingeniero de software responsable del diseño de la aplicación y resultados** se encargó del diseño de la aplicación, así como la apariencia como la navegabilidad que este debería tener. Además, se encargó de la creación de datos para probar la aplicación con el fin de presentar los resultados en el video e interpretarlos.
 
