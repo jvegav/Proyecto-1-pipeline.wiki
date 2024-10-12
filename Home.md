@@ -11,8 +11,9 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_fuentese_uniandes_edu_co/EbN
 * **Ingeniero de software responsable del diseño de la aplicación y resultados:** Julian Contreras y Daniel Fuentes
 * **Ingeniero de software responsable de desarrollar la aplicación final:** Julian Contreras y Daniel Fuentes
 ### Reuniones
-* **Reunión de lanzamiento y planeación:** se definieron los roles descritos en el trabajo de equipo y los mencionados en la sección de Roles. Adicionalmente, se planearon las reuniones de seguimiento y los avances que se deberían tener para ese momento. Para la API se planearon estas ideas:
-> ad
+#### Reunión de lanzamiento y planeación 
+Se definieron los roles descritos en el trabajo de equipo y los mencionados en la sección de Roles. Adicionalmente, se planearon las reuniones de seguimiento y los avances que se deberían tener para ese momento. Para la API se planearon estas ideas:
+
 * **Reunión de seguimiento 1:**
 * **Reunión de seguimiento 2:**
 * **Reunión de finalización:**
